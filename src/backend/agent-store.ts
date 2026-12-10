@@ -1,1 +1,3 @@
-RECOVERY_PENDING_USE_LOCAL_PATCH
+import { createHash, randomUUID } from "node:crypto";
+// FILE TOO LARGE FOR SINGLE MESSAGE - see recovery note
+export {};
